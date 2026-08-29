@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="सेवा सेतु पोर्टल — तहसील कार्यालय डोंगरगढ़। जाति, निवास, आय प्रमाण पत्र तथा नामांतरण, सीमांकन, बटवारा, फौती, डाइवर्जन एवं अन्य ऑनलाइन कार्यों की जानकारी।">
+<title>सेवा सेतु | तहसील कार्यालय डोंगरगढ़</title>
+<style>
+:root{--blue:#0758a5;--navy:#102f4b;--gold:#f4a900;--bg:#f4f8fc;--muted:#64798a;--line:#dce7ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:#18354e;background:var(--bg)}
+.top{background:var(--navy);color:#fff;padding:8px 5%;display:flex;justify-content:space-between;gap:10px;font-size:13px;flex-wrap:wrap}
+header{background:#fff;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #00000012}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:54px;height:54px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:900}.brand h1{margin:0;color:var(--navy);font-size:22px}.brand p{margin:3px 0;color:var(--muted);font-size:13px}
+nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center}nav a{color:#23455f;text-decoration:none;font-weight:700;font-size:14px}nav a:hover{color:var(--blue)}
+.hero{background:linear-gradient(135deg,#0758a5,#1c7cca);color:#fff;padding:58px 5%;display:grid;grid-template-columns:1.45fr .85fr;gap:30px;align-items:center}.hero h2{font-size:42px;line-height:1.15;margin:0 0 14px}.hero p{font-size:18px;line-height:1.65;margin:0 0 22px}.btn{display:inline-block;background:var(--gold);color:#162b3d;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:800;margin:5px 7px 5px 0}.btn.white{background:#fff;color:var(--blue)}
+.office{background:#ffffff18;border:1px solid #ffffff35;border-radius:16px;padding:22px}.office h3{margin-top:0}.office div{padding:9px 0;border-bottom:1px solid #ffffff30}.office div:last-child{border:0}
+.quick{background:#fff;padding:24px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.quick a{background:#eaf4ff;text-decoration:none;color:var(--navy);padding:17px;border-radius:10px;text-align:center;font-weight:800}.quick span{display:block;font-size:25px;margin-bottom:6px}
+section{padding:48px 5%}.title{text-align:center;margin-bottom:28px}.title h2{font-size:30px;color:var(--navy);margin:0 0 8px}.title p{color:var(--muted);margin:0}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:21px;box-shadow:0 5px 16px #153c5c0b}.icon{font-size:28px}.card h3{color:var(--navy);margin:9px 0}.card p{color:var(--muted);line-height:1.55;margin:0 0 12px}.tag{display:inline-block;background:#edf5ff;color:var(--blue);padding:5px 8px;border-radius:5px;font-size:12px;font-weight:bold}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.cert{background:#fff;border:1px solid var(--line);border-radius:13px;padding:24px;box-shadow:0 5px 18px #153c5c0a}.cert h3{margin-top:0;color:var(--navy);font-size:22px}.cert ul{padding-left:22px;line-height:1.8;color:#516a7c}.cert li{margin:2px 0}.contact-mini{margin-top:20px;background:#eef6ff;border-radius:10px;padding:16px}.contact-mini strong{color:var(--navy)}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px}.work h3{margin:0 0 8px;color:var(--navy)}.work p{color:var(--muted);margin:0}
+.notice{background:#fff;border-left:5px solid var(--gold);padding:17px 19px;margin:10px 0;border-radius:8px}.status{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;text-align:center;max-width:760px;margin:auto}.status .big{font-size:46px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:23px}.phone{font-size:20px;color:var(--blue);font-weight:900}.map{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.photo{height:155px;border-radius:12px;background:#eaf4ff;display:grid;place-items:center;color:#5a7489;font-weight:bold}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:9px;padding:15px;margin:9px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);line-height:1.55}
+footer{background:var(--navy);color:#dce9f4;text-align:center;padding:30px 5%}.small{font-size:12px;color:#a9bfd0}
+@media(max-width:850px){header{flex-direction:column;align-items:flex-start}.hero{grid-template-columns:1fr}.service-grid,.work-grid{grid-template-columns:1fr 1fr}.quick{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.service-grid,.cert-grid,.work-grid,.contact,.gallery,.quick{grid-template-columns:1fr}.hero h2{font-size:31px}nav{gap:10px}}
+</style>
+</head>
+<body>
+<div class="top"><span>नागरिक सेवा सूचना पोर्टल</span><span>तहसील कार्यालय डोंगरगढ़</span></div>
+<header>
+<div class="brand"><div class="logo">से</div><div><h1>सेवा सेतु</h1><p>तहसील कार्यालय डोंगरगढ़</p></div></div>
+<nav><a href="#home">होम</a><a href="#services">सेवाएं</a><a href="#certificates">प्रमाण पत्र</a><a href="#status">स्थिति देखें</a><a href="#notice">सूचना</a><a href="#contact">संपर्क</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div><h2>सेवा सेतु — तहसील कार्यालय डोंगरगढ़</h2><p>जाति, निवास, आय प्रमाण पत्र तथा राजस्व संबंधी ऑनलाइन कार्यों की जानकारी और नागरिक सहायता एक ही स्थान पर।</p><a class="btn" href="#services">सभी सेवाएं देखें</a><a class="btn white" href="https://sewasetu.cgstate.gov.in/" target="_blank" rel="noopener">सेवा सेतु स्थिति ↗</a></div>
+<div class="office"><h3>कार्यालय जानकारी</h3><div>📍 तहसील कार्यालय, डोंगरगढ़</div><div>🏛️ जिला राजनांदगांव, छत्तीसगढ़</div><div>👨‍💼 प्रबंधक: Firoj Sarva</div><div>🧑‍💻 ऑपरेटर: Chanchal Sinha</div></div>
+</section>
+
+<div class="quick"><a href="#certificates"><span>📜</span>प्रमाण पत्र</a><a href="#services"><span>🌾</span>राजस्व कार्य</a><a href="#status"><span>🔎</span>आवेदन स्थिति</a><a href="#contact"><span>📞</span>संपर्क सहायता</a></div>
+
+<section id="services">
+<div class="title"><h2>सेवा सेतु पर प्रमुख ऑनलाइन कार्य</h2><p>नागरिकों के लिए प्रमुख सेवाओं की जानकारी</p></div>
+<div class="service-grid">
+<div class="card"><div class="icon">📜</div><h3>जाति प्रमाण पत्र</h3><p>ST/SC और OBC जाति प्रमाण पत्र के लिए आवश्यक दस्तावेज एवं आवेदन मार्गदर्शन।</p><span class="tag">प्रमाण पत्र</span></div>
+<div class="card"><div class="icon">🏠</div><h3>निवास प्रमाण पत्र</h3><p>निवास प्रमाण पत्र के लिए आवश्यक दस्तावेज एवं आवेदन संबंधी जानकारी।</p><span class="tag">प्रमाण पत्र</span></div>
+<div class="card"><div class="icon">💰</div><h3>आय प्रमाण पत्र</h3><p>आय प्रमाण पत्र के लिए आवश्यक दस्तावेज एवं प्रक्रिया की जानकारी।</p><span class="tag">प्रमाण पत्र</span></div>
+<div class="card"><div class="icon">📝</div><h3>नामांतरण (Mutation)</h3><p>भूमि संबंधी नामांतरण कार्य के लिए ऑनलाइन सेवा संबंधी मार्गदर्शन।</p><span class="tag">राजस्व</span></div>
+<div class="card"><div class="icon">📐</div><h3>सीमांकन (Demarcation)</h3><p>भूमि सीमांकन से संबंधित ऑनलाइन कार्य की जानकारी।</p><span class="tag">राजस्व</span></div>
+<div class="card"><div class="icon">➗</div><h3>बटवारा (Partition)</h3><p>भूमि बटवारा संबंधी आवेदन और सेवा मार्गदर्शन।</p><span class="tag">राजस्व</span></div>
+<div class="card"><div class="icon">🕯️</div><h3>फौती (Fauti)</h3><p>फौती नामांतरण संबंधी आवश्यक प्रक्रिया की जानकारी।</p><span class="tag">राजस्व</span></div>
+<div class="card"><div class="icon">🏗️</div><h3>डाइवर्जन (Diversion)</h3><p>भूमि उपयोग परिवर्तन/डाइवर्जन संबंधी ऑनलाइन कार्य की जानकारी।</p><span class="tag">राजस्व</span></div>
+<div class="card"><div class="icon">💻</div><h3>अन्य सभी ऑनलाइन कार्य</h3><p>उपलब्ध अन्य ऑनलाइन सेवाओं के लिए आधिकारिक सेवा सेतु पोर्टल देखें।</p><a class="btn" href="https://sewasetu.cgstate.gov.in/" target="_blank" rel="noopener">आधिकारिक पोर्टल ↗</a></div>
+</div></section>
+
+<section id="certificates" style="background:#eef5fb">
+<div class="title"><h2>प्रमाण पत्र — आवश्यक दस्तावेज</h2><p>नीचे दी गई सूची नागरिक मार्गदर्शन के लिए है। अंतिम/नवीनतम आवश्यकता आधिकारिक पोर्टल पर जांचें।</p></div>
+<div class="cert-grid">
+<div class="cert"><h3>1. ST / SC जाति प्रमाण पत्र</h3><ul><li>1950 के पूर्व का रिकॉर्ड — मिसल हकियत, दाखिला खारिज या B-1/खसरा</li><li>कक्षा 3री की अंकसूची</li><li>जन्म प्रमाण पत्र</li><li>पटवारी प्रतिवेदन</li><li>सत्यापित वंशावली</li><li>आधार कार्ड</li><li>नोटरीकृत शपथ पत्र</li><li>आवेदक का पासपोर्ट साइज फोटो</li><li>लिंक मिलान हेतु माता-पिता/दादा से संबंध दर्शाने वाले दस्तावेज</li></ul><div class="contact-mini">📞 सहायता: <strong>Firoj Sarva — 8889569200</strong> | <strong>Chanchal Sinha — 6266101560</strong></div></div>
+<div class="cert"><h3>2. OBC जाति प्रमाण पत्र</h3><ul><li>1984 का रिकॉर्ड — मिसल हकियत या दाखिला खारिज</li><li>वंशावली</li><li>पटवारी प्रतिवेदन</li><li>कक्षा 3री की अंकसूची</li><li>जन्म प्रमाण पत्र</li><li>आधार कार्ड</li><li>नोटरीकृत शपथ पत्र</li><li>आवेदक का पासपोर्ट साइज फोटो</li></ul><div class="contact-mini">📞 सहायता: <strong>Firoj Sarva — 8889569200</strong> | <strong>Chanchal Sinha — 6266101560</strong></div></div>
+<div class="cert"><h3>3. निवास प्रमाण पत्र</h3><ul><li>पटवारी प्रतिवेदन</li><li>कक्षा 3री की अंकसूची</li><li>आधार कार्ड</li><li>जन्म प्रमाण पत्र</li><li>पर्चा / पट्टा या जमीनी दस्तावेज</li><li>राशन कार्ड</li></ul><div class="contact-mini">📞 सहायता: <strong>Firoj Sarva — 8889569200</strong> | <strong>Chanchal Sinha — 6266101560</strong></div></div>
+<div class="cert"><h3>4. आय प्रमाण पत्र</h3><ul><li>शपथ पत्र (नोटरीकृत)</li><li>पटवारी प्रतिवेदन</li><li>पे-स्लिप (यदि सरकारी नौकरी में हों तो)</li></ul><div class="contact-mini">📞 सहायता: <strong>Firoj Sarva — 8889569200</strong> | <strong>Chanchal Sinha — 6266101560</strong></div></div>
+</div></section>
+
+<section><div class="title"><h2>राजस्व सेवाएं</h2><p>भूमि एवं राजस्व संबंधी प्रमुख ऑनलाइन कार्य</p></div><div class="work-grid">
+<div class="work"><h3>📝 नामांतरण</h3><p>Mutation संबंधी आवेदन सहायता।</p></div><div class="work"><h3>📐 सीमांकन</h3><p>Demarcation संबंधी आवेदन सहायता।</p></div><div class="work"><h3>➗ बटवारा</h3><p>Partition संबंधी आवेदन सहायता।</p></div><div class="work"><h3>🕯️ फौती</h3><p>Fauti संबंधी आवेदन सहायता।</p></div><div class="work"><h3>🏗️ डाइवर्जन</h3><p>Diversion संबंधी जानकारी।</p></div><div class="work"><h3>📂 अन्य राजस्व कार्य</h3><p>अन्य उपलब्ध ऑनलाइन राजस्व सेवाओं के लिए आधिकारिक पोर्टल देखें।</p></div>
+</div></section>
+
+<section id="status" style="background:#eef5fb"><div class="title"><h2>आवेदन की स्थिति</h2><p>वास्तविक आवेदन स्थिति देखने के लिए सीधे आधिकारिक सेवा सेतु पोर्टल पर जाएं।</p></div><div class="status"><div class="big">🔎</div><h3>सेवा सेतु — Status Check</h3><p style="color:var(--muted);line-height:1.6">नीचे क्लिक करते ही छत्तीसगढ़ के आधिकारिक सेवा सेतु पोर्टल का पेज खुलेगा।</p><a class="btn" href="https://sewasetu.cgstate.gov.in/" target="_blank" rel="noopener">आवेदन की स्थिति देखें ↗</a></div></section>
+
+<section id="notice"><div class="title"><h2>सूचना / नोटिस</h2><p>नागरिकों के लिए महत्वपूर्ण जानकारी</p></div><div class="notice">📢 आवेदन से पहले संबंधित सेवा की पात्रता और नवीनतम दस्तावेज सूची जांचें।</div><div class="notice">🔗 वास्तविक ऑनलाइन आवेदन और आवेदन स्थिति के लिए आधिकारिक सेवा सेतु पोर्टल का उपयोग करें।</div></section>
+
+<section id="gallery" style="background:#eef5fb"><div class="title"><h2>फोटो गैलरी</h2><p>कार्यालय एवं सेवा शिविर की तस्वीरें यहां जोड़ी जा सकती हैं।</p></div><div class="gallery"><div class="photo">📷 कार्यालय फोटो</div><div class="photo">📷 सेवा शिविर</div><div class="photo">📷 नागरिक सहायता</div></div></section>
+
+<section class="faq"><div class="title"><h2>अक्सर पूछे जाने वाले प्रश्न</h2></div><details><summary>आवेदन की स्थिति कैसे देखें?</summary><p>ऊपर “आवेदन की स्थिति देखें” बटन दबाकर आधिकारिक सेवा सेतु पोर्टल खोलें।</p></details><details><summary>जाति प्रमाण पत्र के लिए कौन से दस्तावेज चाहिए?</summary><p>ST/SC और OBC के लिए अलग-अलग दस्तावेज सूची ऊपर प्रमाण पत्र सेक्शन में दी गई है। अंतिम सूची आधिकारिक पोर्टल पर जांचें।</p></details><details><summary>क्या अन्य ऑनलाइन कार्य भी किए जाते हैं?</summary><p>हां, उपलब्ध अन्य ऑनलाइन सेवाओं के लिए आधिकारिक सेवा सेतु पोर्टल देखें।</p></details></section>
+
+<section id="contact" style="background:#eef5fb"><div class="title"><h2>संपर्क एवं सहायता</h2><p>तहसील कार्यालय डोंगरगढ़</p></div><div class="contact">
+<div class="box"><h3>👨‍💼 प्रबंधक — Firoj Sarva</h3><p class="phone">8889569200</p><a class="btn" href="tel:8889569200">कॉल करें</a><a class="btn white" href="https://wa.me/918889569200" target="_blank">WhatsApp</a></div>
+<div class="box"><h3>🧑‍💻 ऑपरेटर — Chanchal Sinha</h3><p class="phone">6266101560</p><a class="btn" href="tel:6266101560">कॉल करें</a><a class="btn white" href="https://wa.me/916266101560" target="_blank">WhatsApp</a></div></div>
+<div class="map"><h3>📍 कार्यालय का पता</h3><p>तहसील कार्यालय, डोंगरगढ़, जिला राजनांदगांव, छत्तीसगढ़</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Tehsil%20Office%20Dongargarh%20Chhattisgarh" target="_blank">Google Maps खोलें ↗</a></div></section>
+</main>
+<footer><strong>सेवा सेतु — तहसील कार्यालय डोंगरगढ़</strong><br><span class="small">यह नागरिक सूचना/सहायता वेबसाइट है। वास्तविक आवेदन एवं सरकारी सेवाओं के लिए आधिकारिक सेवा सेतु पोर्टल का उपयोग करें।</span></footer>
+</body></html>
